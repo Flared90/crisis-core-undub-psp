@@ -1,5 +1,7 @@
 # Crisis Core: Final Fantasy VII – Undub giapponese (PSP)
 
+**Italiano** · [English](README.en.md)
+
 Strumenti per completare l'undub della versione europea PSP di *Crisis Core: Final Fantasy VII*,
 con **voci e labiale giapponesi** e **testi italiani**.
 
@@ -11,6 +13,14 @@ con **voci e labiale giapponesi** e **testi italiani**.
 >
 > I file vanno estratti dalle **tue** copie. Qui **non c'è nessun file del gioco** e nessun audio
 > già pronto: solo programmi e istruzioni. Per favore non chiedere i file del gioco.
+
+## Come è nato l'undub
+
+Voci e filmati sono stati sostituiti **a mano**: ho separato audio e video di ogni filmato, scambiato
+la traccia audio con quella giapponese e rimontato il tutto. Per orientarmi ho studiato la versione
+americana e altri undub già esistenti, fra cui quello spagnolo: grazie a chi li ha realizzati.
+
+Gli strumenti di questo repository sono arrivati dopo, per completare labiale e scene mute.
 
 ## Cosa risolve
 
