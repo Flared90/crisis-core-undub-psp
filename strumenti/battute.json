@@ -1,0 +1,192 @@
+[
+ {
+  "file": "file000064",
+  "personaggio": "Zack",
+  "durata": 0.6961,
+  "frasi": [
+   {
+    "inizio": 0.02,
+    "fine": 0.66,
+    "testo": "ザックだっ！"
+   }
+  ]
+ },
+ {
+  "file": "file000065",
+  "personaggio": "Angeal",
+  "durata": 1.2069,
+  "frasi": [
+   {
+    "inizio": 0.02,
+    "fine": 1.1869,
+    "testo": "順調か？"
+   }
+  ]
+ },
+ {
+  "file": "file000066",
+  "personaggio": "Zack",
+  "durata": 3.4824,
+  "frasi": [
+   {
+    "inizio": 0.05,
+    "fine": 1.4,
+    "testo": "何だよ、アンジール！？"
+   },
+   {
+    "inizio": 1.87,
+    "fine": 3.38,
+    "testo": "なんでしんらへいなんだ！？"
+   }
+  ]
+ },
+ {
+  "file": "file000067",
+  "personaggio": "Angeal",
+  "durata": 4.8291,
+  "frasi": [
+   {
+    "inizio": 0.02,
+    "fine": 4.8091,
+    "testo": "中身はウータイ兵だ。お前はそのまま、上のエリアへ出ろ。"
+   }
+  ]
+ },
+ {
+  "file": "file000068",
+  "personaggio": "Zack",
+  "durata": 0.9283,
+  "frasi": [
+   {
+    "inizio": 0.02,
+    "fine": 0.9,
+    "testo": "はちばんがいか！？"
+   }
+  ]
+ },
+ {
+  "file": "file000069",
+  "personaggio": "Angeal",
+  "durata": 2.3679,
+  "frasi": [
+   {
+    "inizio": 0.02,
+    "fine": 2.3479,
+    "testo": "だがまず、道を切り開け。"
+   }
+  ]
+ },
+ {
+  "file": "file000070",
+  "personaggio": "Zack",
+  "durata": 0.8354,
+  "frasi": [
+   {
+    "inizio": 0.05,
+    "fine": 0.8,
+    "testo": "切り開くぅ！？"
+   }
+  ]
+ },
+ {
+  "file": "file000071",
+  "personaggio": "Angeal",
+  "durata": 2.2982,
+  "frasi": [
+   {
+    "inizio": 0.02,
+    "fine": 2.2782,
+    "testo": "すぐにわかる。気をつけろ。"
+   }
+  ]
+ },
+ {
+  "file": "file000072",
+  "personaggio": "Zack",
+  "durata": 1.4855,
+  "frasi": [
+   {
+    "inizio": 0.08,
+    "fine": 1.47,
+    "testo": "暴れていいんだな！？"
+   }
+  ]
+ },
+ {
+  "file": "file000073",
+  "personaggio": "Angeal",
+  "durata": 1.4391,
+  "frasi": [
+   {
+    "inizio": 0.02,
+    "fine": 1.4191,
+    "testo": "ほどほどにな。"
+   }
+  ]
+ },
+ {
+  "file": "file000074",
+  "personaggio": "Zack",
+  "durata": 1.0908,
+  "frasi": [
+   {
+    "inizio": 0.08,
+    "fine": 1.07,
+    "testo": "よーし行くぜ！"
+   }
+  ]
+ },
+ {
+  "file": "file000075",
+  "personaggio": "Angeal",
+  "durata": 0.789,
+  "frasi": [
+   {
+    "inizio": 0.02,
+    "fine": 0.769,
+    "testo": "悪くない。"
+   }
+  ]
+ },
+ {
+  "file": "file000076",
+  "personaggio": "Zack",
+  "durata": 2.9716,
+  "frasi": [
+   {
+    "inizio": 0,
+    "fine": 1.03,
+    "testo": "楽勝楽勝！"
+   },
+   {
+    "inizio": 1.27,
+    "fine": 2.94,
+    "testo": "ファーストも、すぐだな！"
+   }
+  ]
+ },
+ {
+  "file": "file000077",
+  "personaggio": "Angeal",
+  "durata": 2.1589,
+  "frasi": [
+   {
+    "inizio": 0.02,
+    "fine": 2.1389,
+    "testo": "ホームの奥の階段をあがれ。"
+   }
+  ]
+ },
+ {
+  "file": "file000078",
+  "personaggio": "Zack",
+  "durata": 0.7193,
+  "frasi": [
+   {
+    "inizio": 0.02,
+    "fine": 0.68,
+    "testo": "了解っ！"
+   }
+  ]
+ }
+]

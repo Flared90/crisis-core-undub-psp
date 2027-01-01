@@ -1,0 +1,15 @@
+# Nessun file del gioco o audio deve finire nel repository
+*.pkg
+*.fse
+*.iso
+*.cso
+*.unk
+*.at3
+*.pmf
+*.wav
+*.Atel
+DISCIMG*
+EBOOT*
+PARAM.SFO
+__pycache__/
+*.pyc
