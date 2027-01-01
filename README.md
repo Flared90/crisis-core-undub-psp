@@ -17,8 +17,9 @@ con **voci e labiale giapponesi** e **testi italiani**.
 ## Come è nato l'undub
 
 Voci e filmati sono stati sostituiti **a mano**: ho separato audio e video di ogni filmato, scambiato
-la traccia audio con quella giapponese e rimontato il tutto. Per orientarmi ho studiato la versione
-americana e altri undub già esistenti, fra cui quello spagnolo: grazie a chi li ha realizzati.
+la traccia audio con quella giapponese e rimontato il tutto con **XviD4PSP**. Per orientarmi ho
+studiato la versione americana e altri undub già esistenti, fra cui quello spagnolo: grazie a chi li
+ha realizzati.
 
 Gli strumenti di questo repository sono arrivati dopo, per completare labiale e scene mute.
 

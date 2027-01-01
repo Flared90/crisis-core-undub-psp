@@ -17,8 +17,9 @@ Tools to complete the undub of the European PSP version of *Crisis Core: Final F
 ## How the undub was made
 
 Voices and movies were replaced **by hand**: I split the audio and video of each movie, swapped the
-audio track with the Japanese one and put everything back together. To find my way I studied the US
-version and other existing undubs, including the Spanish one: thanks to the people who made them.
+audio track with the Japanese one and put everything back together with **XviD4PSP**. To find my way I
+studied the US version and other existing undubs, including the Spanish one: thanks to the people who
+made them.
 
 The tools in this repository came later, to complete the lip sync and the silent scenes.
 
